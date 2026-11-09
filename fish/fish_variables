@@ -1,0 +1,4 @@
+# This file contains fish universal variable definitions.
+# VERSION: 3.0
+SETUVAR --export XCURSOR_SIZE:16
+SETUVAR fish_user_paths:/Users/rainz/\x2elocal/bin

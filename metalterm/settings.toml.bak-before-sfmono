@@ -1,0 +1,27 @@
+[window]
+opacity = 1.0
+background_blur = 0
+confirm_close = "never"
+transparent_bars = true
+always_show_tabs = false
+
+[typography]
+font_size = 13
+family = "PlemolJP Console NF"
+line_height = 1.2
+
+[motion]
+status_bar_animation = "on"
+keypress = "pop"
+cursor_motion = "squash"
+
+[appearance]
+theme = "soft-oled"
+
+[renderer]
+substitute_spinner = true
+frame_cap = "display"
+energy_saving = true
+
+[shell]
+input_dock = false
