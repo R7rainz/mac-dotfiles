@@ -1,14 +1,15 @@
 [window]
 opacity = 1.0
-background_blur = 0
+background_blur = 20
 confirm_close = "never"
 transparent_bars = true
 always_show_tabs = false
 
 [typography]
-font_size = 13
-family = "JetBrains Mono"
+font_size = 14.0
+family = "Maple Mono NF"
 line_height = 1.2
+cursor = "bar"
 
 [motion]
 status_bar_animation = "on"
@@ -16,7 +17,9 @@ keypress = "pop"
 cursor_motion = "squash"
 
 [appearance]
-theme = "soft-oled"
+theme = "custom:yohaku"
+command_gutter = false
+ui_scale = 0.9
 
 [renderer]
 substitute_spinner = true
