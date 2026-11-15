@@ -1,0 +1,34 @@
+# ─── Yohaku 余白 ─────────────────────────────────────────────
+theme = yohaku
+
+# Type: Maple Mono for code, PlemolJP for Japanese (静けさの中に、強さがある)
+font-family = Maple Mono NF
+font-family = PlemolJP Console NF
+font-size = 14
+adjust-cell-height = 15%
+# Maple's built-in icons are drawn wider than a cell and spill into the next character,
+# so icons come from Symbols Nerd Font (the same set Ghostty ships), letters stay Maple.
+font-codepoint-map = U+E000-U+F8FF=Symbols Nerd Font
+font-codepoint-map = U+F0000-U+F1AF0=Symbols Nerd Font
+font-codepoint-map = U+23FB-U+23FE,U+2665,U+26A1,U+2B58=Symbols Nerd Font
+
+# Space to breathe
+window-padding-x = 16
+window-padding-y = 12
+window-padding-balance = true
+
+# Ink on glass
+background-opacity = 1.0
+# Native macOS glass (macOS 26+), drawn by the system; swap for a number (e.g. 20) for Ghostty's own blur.
+background-blur = macos-glass-regular
+unfocused-split-opacity = 0.85
+macos-titlebar-style = tabs
+
+cursor-style = bar 
+cursor-style-blink = false
+
+# The Dock icon wears the theme: a vermilion ghost on ink
+macos-icon = custom-style
+macos-icon-frame = aluminum
+macos-icon-ghost-color = #ff6b4a
+macos-icon-screen-color = #0f1315,#171c1f
