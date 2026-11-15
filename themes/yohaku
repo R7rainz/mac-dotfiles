@@ -1,0 +1,24 @@
+# Yohaku 余白 — ink, washi, and one vermilion seal.
+palette = 0=#252f35
+palette = 1=#ff6b4a
+palette = 2=#a8d672
+palette = 3=#ffcb6b
+palette = 4=#7eb0ff
+palette = 5=#c597f0
+palette = 6=#63d0c0
+palette = 7=#ebe5dc
+palette = 8=#5a6275
+palette = 9=#ff8a6e
+palette = 10=#c1e896
+palette = 11=#ffdb94
+palette = 12=#a3c8ff
+palette = 13=#dab8ff
+palette = 14=#8ce3d6
+palette = 15=#fffaf3
+background = #0f1315
+foreground = #ebe5dc
+cursor-color = #ff6b4a
+cursor-text = #0f1315
+selection-background = #2f3b43
+selection-foreground = #fff4ea
+split-divider-color = #252f35
