@@ -1,13 +1,18 @@
-# ─── Yohaku 余白 ─────────────────────────────────────────────
-theme = yohaku
+# ─── Theme ───────────────────────────────────────────────────
+# GruvChad lives in themes/; the others are built in: Gruvbox Dark Hard, Kanagawa Dragon, Rose Pine Moon, TokyoNight Night, Xcode Dark hc
+# theme = Dead Letter Office
+theme = Karasu Night
 
-# Type: Maple Mono for code, PlemolJP for Japanese (静けさの中に、強さがある)
-font-family = Maple Mono NF
-font-family = PlemolJP Console NF
-font-size = 14
+# Type: OpenMono Nerd (github.com/anomalyco/openmono, the terminal build: every glyph one cell wide)
+font-family = OpenMono Nerd
+font-size = 15
+# Thicker strokes: on the 1080p Dell (≈82 ppi) macOS draws thin, blurry text. Applies to every
+# display; strength runs 0 (lightest) to 255 (strongest).
+font-thicken = true 
+font-thicken-strength = 64
 adjust-cell-height = 15%
-# Maple's built-in icons are drawn wider than a cell and spill into the next character,
-# so icons come from Symbols Nerd Font (the same set Ghostty ships), letters stay Maple.
+# Icons always come from Symbols Nerd Font (the set Ghostty ships), so they keep one size
+# whatever the text font is.
 font-codepoint-map = U+E000-U+F8FF=Symbols Nerd Font
 font-codepoint-map = U+F0000-U+F1AF0=Symbols Nerd Font
 font-codepoint-map = U+23FB-U+23FE,U+2665,U+26A1,U+2B58=Symbols Nerd Font
@@ -20,15 +25,35 @@ window-padding-balance = true
 # Ink on glass
 background-opacity = 1.0
 # Native macOS glass (macOS 26+), drawn by the system; swap for a number (e.g. 20) for Ghostty's own blur.
-background-blur = macos-glass-regular
+# background-blur = macos-glass-regular
 unfocused-split-opacity = 0.85
 macos-titlebar-style = tabs
 
-cursor-style = bar 
-cursor-style-blink = false
+cursor-style = block 
+cursor-style-blink = true
 
-# The Dock icon wears the theme: a vermilion ghost on ink
+# The Dock icon wears the theme: a GruvChad-orange ghost on GruvChad's dark screen
 macos-icon = custom-style
 macos-icon-frame = aluminum
-macos-icon-ghost-color = #ff6b4a
-macos-icon-screen-color = #0f1315,#171c1f
+macos-icon-ghost-color = #e78a4e
+macos-icon-screen-color = #2c2f30,#1e2122
+
+# ⌘ instead of Ctrl for the shell's search keys: ⌘R history (Atuin), ⌘F files, ⌘G folders, ⌘S text in files.
+keybind = super+r=text:\x12
+keybind = super+f=text:\x06
+keybind = super+g=text:\x07
+keybind = super+s=text:\x13
+# Ghostty's own scrollback search moves to ⌘⇧F, since ⌘F now belongs to the shell.
+keybind = super+shift+f=start_search
+# Inside the fuzzy pickers: ⌘⏎ insert the pick, ⌘I show ignored files, ⌘/ toggle preview
+# (sent as Alt-Enter, Alt-I and Ctrl-/, the keys fzf understands).
+keybind = super+enter=text:\x1b\r
+keybind = super+i=text:\x1bi
+keybind = super+slash=text:\x1f
+# Full screen moves from ⌘⏎ to the standard Mac ⌃⌘F.
+keybind = super+ctrl+f=toggle_fullscreen
+
+# fish no longer forces TERM=xterm-256color, so apps see xterm-ghostty (synchronized output, truecolor);
+# over ssh Ghostty falls back to xterm-256color so remote machines still understand the terminal.
+# no-cursor: otherwise shell integration swaps the cursor to a bar at the prompt, ignoring cursor-style.
+shell-integration-features = ssh-env,no-cursor
